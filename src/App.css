@@ -1,0 +1,214 @@
+:root {
+  font-family: 'Pretendard', 'Noto Sans KR', system-ui, sans-serif;
+  color: #0f172a;
+  background:
+    radial-gradient(circle at top left, rgba(253, 186, 116, 0.45), transparent 28%),
+    radial-gradient(circle at top right, rgba(125, 211, 252, 0.35), transparent 24%),
+    linear-gradient(180deg, #fffaf3 0%, #f7fbff 52%, #eef4f8 100%);
+  color-scheme: light;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  width: 100%;
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 32px 16px 56px;
+}
+
+.app-card {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  gap: 20px;
+}
+
+.panel-surface {
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 16px 42px rgba(15, 23, 42, 0.08);
+}
+
+.hero {
+  border-radius: 28px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #b45309;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  line-height: 0.95;
+}
+
+.hero-copy,
+.panel-head p,
+.metric-card p,
+.hero-note p,
+.field small,
+.status {
+  margin: 0;
+  color: #475569;
+}
+
+.hero-note {
+  border-radius: 20px;
+  padding: 18px;
+  background: linear-gradient(160deg, #fff1c9 0%, #ffe4d6 100%);
+}
+
+.hero-note strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.panel {
+  border-radius: 24px;
+  padding: 24px;
+}
+
+.grid.two-col,
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.results-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.field,
+.detail-box {
+  display: grid;
+  gap: 8px;
+}
+
+.field span,
+.detail-box span,
+.metric-card span {
+  font-size: 0.92rem;
+  color: #475569;
+}
+
+.field input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 14px 16px;
+  background: #fff;
+}
+
+.upload-field input {
+  padding: 12px;
+}
+
+.metric-card {
+  border-radius: 24px;
+  padding: 22px;
+}
+
+.metric-card strong,
+.detail-box strong {
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  line-height: 1.05;
+}
+
+.panel-head {
+  margin-bottom: 16px;
+}
+
+.panel-head h2 {
+  margin: 0 0 6px;
+}
+
+.detail-box {
+  border-radius: 18px;
+  padding: 18px;
+  background: linear-gradient(180deg, rgba(241, 245, 249, 0.9), rgba(255, 255, 255, 0.8));
+}
+
+.notes {
+  margin-top: 16px;
+  display: grid;
+  gap: 10px;
+}
+
+.note {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border-radius: 16px;
+  padding: 14px 16px;
+}
+
+.note strong {
+  min-width: 44px;
+}
+
+.note-high {
+  background: rgba(220, 252, 231, 0.9);
+}
+
+.note-medium {
+  background: rgba(254, 249, 195, 0.95);
+}
+
+.note-low {
+  background: rgba(226, 232, 240, 0.95);
+}
+
+.status {
+  margin-top: 14px;
+}
+
+.status.error {
+  color: #b91c1c;
+}
+
+@media (max-width: 840px) {
+  .hero,
+  .grid.two-col,
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero,
+  .panel,
+  .metric-card {
+    padding: 20px;
+  }
+}
